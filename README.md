@@ -1,2 +1,2 @@
 # typescript.course
-This is my with cooperation of ChatGPT course about React Native which was made in Editor!
+This is my with cooperation of ChatGPT course about Typescript which was made in Editor!
